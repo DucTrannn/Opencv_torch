@@ -10,9 +10,9 @@ echo "Current working directory: $PWD"
 
 # Install package torch-torchaudio-torchvision
 echo "Install Torch, Torchaudio, Torchvision"
-pip3 install numpy "$PWD"/torch-2.8.0-cp310-cp310-linux_aarch64.whl
+pip3 install --break-system-packages numpy "$PWD"/torch-2.8.0-cp310-cp310-linux_aarch64.whl
 sleep 1
-pip3 install numpy "$PWD"/torchaudio-2.8.0-cp310-cp310-linux_aarch64.whl
+pip3 install --break-system-packages numpy "$PWD"/torchaudio-2.8.0-cp310-cp310-linux_aarch64.whl
 sleep 1
-pip3 install numpy "$PWD"/torchvision-0.23.0-cp310-cp310-linux_aarch64.whl
+pip3 install --break-system-packages numpy "$PWD"/torchvision-0.23.0-cp310-cp310-linux_aarch64.whl
 echo "Install Torch Successfully!"
