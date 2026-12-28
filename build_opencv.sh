@@ -59,7 +59,6 @@ install_dependencies () {
         cmake \
         git \
         gfortran \
-        libatlas-base-dev \
         libavcodec-dev \
         libavformat-dev \
         libcanberra-gtk3-module \
@@ -77,7 +76,7 @@ install_dependencies () {
         libpostproc-dev \
         libswscale-dev \
         libtbb-dev \
-        libtbb2 \
+        libtbbmalloc2 \
         libtesseract-dev \
         libtiff-dev \
         libv4l-dev \
